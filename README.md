@@ -1,30 +1,48 @@
-<h1 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Leonel+Clavijo" alt="Typing SVG" /></a></h1>
-<h3 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1141F7&width=435&lines=A+passionate+developer+from;Panguipulli+-+Chile" alt="Typing SVG" /></a></h3>
+# Leonel Clavijo Colil · CLAVITECH
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=lclaco&label=Profile%20views&color=0e75b6&style=flat" alt="lclaco" /> </p>
+**Fundador de CLAVITECH | Infraestructura TI, seguridad y desarrollo de software | Chile**
 
-- 🔭 I’m currently working on [INFOSEG Clavijo](https://infosegclavijo.cl/)
+Tengo más de 12 años de experiencia en soporte informático, administración de redes, infraestructura y seguridad. Soy fundador y responsable de **[CLAVITECH](https://clavitech.cl/)**, empresa de servicios tecnológicos orientada a resolver necesidades de empresas y organizaciones.
 
-- 🌱 I’m currently learning **Ruby on Rails, Análisis de Datos**
+## CLAVITECH · Soluciones tecnológicas
 
-- 👨‍💻 All of my projects are available at [github.com/lclaco](github.com/lclaco)
+- Soporte y mantención de infraestructura TI.
+- Instalación, configuración y administración de redes y CCTV.
+- Desarrollo de sitios web y soluciones de gestión.
+- Asesoría, documentación técnica y continuidad operativa.
 
-- 📫 How to reach me **leonelclavijo@gmail.com**
+**[Visitar CLAVITECH](https://clavitech.cl/)**
 
-<h3 align="center">Connect with me:</h3>
-<br>
-<br>
-<p align="center">
-<a href="https://linkedin.com/in/leonelclavijocolil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="leonelclavijocolil" height="30" width="40" /></a>
-<a href="https://www.behance.net/leonelclavijo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="leonelclavijo" height="30" width="40" /></a>
-</p>
-<br>
-<br>
-<h3 align="center">Languages and Tools:</h3>
-<br>
-<br>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+## Perfil profesional
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lclaco&show_icons=true&locale=en&layout=compact" alt="lclaco" /></p>
+- **Infraestructura y operaciones TI:** redes, sistemas, servidores, soporte técnico y continuidad operativa.
+- **Seguridad electrónica:** CCTV, diagnóstico y mantención de infraestructura.
+- **Desarrollo web:** aplicaciones y sitios web, integración de servicios y automatización.
+- **Gestión tecnológica:** documentación, coordinación técnica y mejora continua.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=lclaco&show_icons=true&locale=en" alt="lclaco" /></p>
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript, Bootstrap |
+| Backend | Ruby on Rails, Java, Spring |
+| Datos | PostgreSQL, MySQL, SQL Server |
+| Infraestructura | Windows, Linux, MikroTik, redes y CCTV |
+| Control de versiones | Git, GitHub |
+
+## Portafolio de aprendizaje
+
+Estos repositorios documentan mi formación y práctica en desarrollo de software. Son proyectos académicos o demostrativos, no servicios de producción.
+
+- [Viajes Chile](https://github.com/lclaco/viajesChile) — sitio web de turismo, HTML, CSS y JavaScript.
+- [Explorar repositorios](https://github.com/lclaco?tab=repositories) — ejercicios, aplicaciones y proyectos de formación.
+
+## Conecta conmigo
+
+- [CLAVITECH](https://clavitech.cl/)
+- [LinkedIn](https://linkedin.com/in/leonelclavijocolil)
+- [GitHub](https://github.com/lclaco)
+
+---
+
+**English:** IT infrastructure and technology services professional with 12+ years of experience in technical support, networks, systems, security and web development. Founder of CLAVITECH in Chile, focused on reliable technology solutions and continuous improvement.
